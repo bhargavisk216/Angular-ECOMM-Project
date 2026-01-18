@@ -1,1 +1,15 @@
-<h1>Home Page</h1>
+@if(popularProducts && popularProducts.length){
+<ngb-carousel>
+	@for (item of popularProducts; track item.id) {
+	<ng-template ngbSlide>
+		<div class="picsum-img-wrapper">
+			<img class="product-popular-image"src="{{item.url}}" alt="Random first slide" />
+		</div>
+		<div class="carousel-caption">
+			<h3>{{item.name}}</h3>
+			<p>{{item.description}}</p>
+		</div>
+	</ng-template>
+	}
+</ngb-carousel>
+}

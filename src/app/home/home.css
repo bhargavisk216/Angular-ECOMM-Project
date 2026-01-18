@@ -1,0 +1,5 @@
+.product-popular-image{
+    object-fit: contain;
+    width: 100px;
+    height: 600px;
+}
