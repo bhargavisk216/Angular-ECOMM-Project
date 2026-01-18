@@ -1,0 +1,81 @@
+{
+  "seller": [
+    {
+      "id": "9170",
+      "name": "sai",
+      "email": "s@gmail.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "8e3b",
+      "name": "rinky",
+      "email": "rinky@gmail.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "0764",
+      "name": "peter",
+      "password": "abc@123",
+      "email": "perter@gmail.com"
+    },
+    {
+      "id": "f7c6",
+      "name": "anil",
+      "password": "abc@123",
+      "email": "anil@test.com"
+    },
+    {
+      "id": "28e5",
+      "name": "bhasker",
+      "password": "abc@123",
+      "email": "bhasker@test.com"
+    },
+    {
+      "id": "0756",
+      "name": "bill",
+      "Password": "abc@123",
+      "email": "bill@test.com"
+    },
+    {
+      "id": "8020",
+      "name": "rinky",
+      "password": "abc@123",
+      "email": "abc@gmail.com"
+    },
+    {
+      "id": "5946",
+      "name": "don",
+      "password": "don123",
+      "email": "don@test.com"
+    }
+  ],
+  "products": [
+    {
+      "name": "Apple Watch",
+      "price": "3000",
+      "category": "Electronic",
+      "color": "Orange",
+      "description": "Apple watch for time",
+      "url": "https://www.bing.com/th/id/OIP.SKrjebY1xzswB-P9OSFQQAHaHB?w=250&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2",
+      "id": "4a41"
+    },
+    {
+      "name": "iphone",
+      "price": "3500",
+      "category": "Electronic",
+      "color": "orange",
+      "description": "iphone new model",
+      "url": "https://th.bing.com/th?id=OPHS.0MgTwZ5xb46N%2fw474C474&w=128&h=168&o=5&dpr=1.5&bw=6&bc=ffffff&pid=21.1",
+      "id": "1a3e"
+    },
+    {
+      "name": "Bottle",
+      "price": "45",
+      "category": "plastic",
+      "color": "blue glass bottle",
+      "description": "cold and hot water use B",
+      "url": "https://th.bing.com/th/id/OIP.XQvXHBRRLUYVM57h_KIxzAAAAA?w=108&h=108&c=1&bgcl=439aff&r=0&o=7&dpr=1.5&pid=ImgRC&rm=3",
+      "id": "569e"
+    }
+  ]
+}
